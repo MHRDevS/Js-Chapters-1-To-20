@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Js Chapters 1 To 20</title>
+</head>
+<body>
+    <script>
+                    // <!-- Chapter 01: START FROM HERE -->
+    
+  // Q1: 
+  alert("Welcome to my Js Assigment Chapters!");
+
+  // Q2: 
+  alert("Error! Please enter a valid password.");
+
+  // Q3:
+  alert("Welcome to JS Assigment Chapters...\nHappy Coding!");
+
+  // Q4:
+  alert("Welcome to JS Assigment Chapters...");
+  alert("Happy Coding!");
+
+  // Q5:
+  alert("Hello... I can run JS through my browser's console");
+
+  // Q6:
+  alert("Welcome to my Js project!");
+
+  // Q7:
+  alert("This script is placed at the end of body");
+
+    </script>
+
+    <script>
+
+                    // <!-- Chapter 02: START FROM HERE -->
+    
+    // Q1
+  var userName;
+
+  // Q2
+  var myName = "Muhammad Hassan Raza";
+
+  // Q3
+  var message = "Hello World";
+  alert(message);
+
+  // Q4
+  var name = "Muhammad Hassan Raza";
+  var age = "19";
+  var institute = "ABC College";
+  var course = "Web Development";
+
+  alert(name);
+  alert(age);
+  alert(institute);
+  alert(course);
+
+  // Q5
+  var pizza = "PIZZA\nPIZZ\nPIZ\nPI\nP";
+  alert(pizza);
+
+  // Q6
+  var numChildren = "0";
+  var partner = "0";
+  var Location = "karachi";
+  var job = "Developer";
+
+  alert(
+      "You will be a " +
+       job +
+        " in " +
+          Location +
+          ", and married to " +
+          partner +
+          " with " +
+          numChildren +
+          " kids."
+      );
+
+  // Q7
+  var email = "abc@xyz.com";
+  alert("My email address is " + email);
+
+  // Q8
+  var book = "A smarter way to learn JavaScript";
+  alert("I am trying to learn from the book " + book);
+
+  // Q9
+  alert("My name is " + name);
+  alert("I am " + age + " years old");
+  alert("I study in " + institute);
+  alert("I take " + course + " classes");
+
+  // Q10
+  document.write("My name is " + name);
+    
+    </script>
+
+    <script>
+
+                    // <!-- Chapter 03: START FROM HERE -->
+
+  // Q1
+  var age = 19;
+  alert("I am " + age + " years old");
+
+  // Q2
+  var visitCount = 21;
+  alert("You have visited this site " + visitCount + " times");
+
+  // Q3
+  var birthYear = 2006;
+  document.write("My birth year is " + birthYear + "<br>");
+  document.write("Data type of my declared variable is " + typeof birthYear + "<br><br>");
+
+  // Q4
+  var visitorName = "M.H.R";
+  var productTitle = "T-Shirt";
+  var quantity = 5;
+
+  document.write(
+    visitorName + " ordered " + quantity + " " + productTitle +
+    "(s) on XYZ Clothing store"
+  );
+
+    </script>
+
+    <script>
+
+                    // <!-- Chapter 04: START FROM HERE -->
+
+  // Q1
+  let a = 10, b = 20, c = 30;
+
+  // Q2
+  let name;
+  let _age;
+  let $price;
+  let totalMarks1;
+  let my1stVariable;
+
+  // Illegal variable names (sirf samajhne ke liye, likhne par error aayega)
+  // let 1name;
+  // let my-name;
+  // let var;
+  // let my name;
+  // let @price;
+
+  // Q3
+
+  // <h1>Rules for naming JS variables</h1>
+
+  // <p>
+  // b. Variable names can only contain letters, numbers, $ and _.  
+  // <br>
+  // For example: <b>$my_1stVariable</b>
+  // </p>
+
+  // <p>
+  // c. Variables must begin with a letter, $ or _.  
+  // <br>
+  // For example: <b>$name, _name or name</b>
+  // </p>
+
+  // <p>
+  // d. Variable names are case sensitive
+  // </p>
+
+  // <p>
+  // e. Variable names should not be JS keywords
+  // </p>
+
+    </script>
+
+    <script>
+
+                    // <!-- Chapter 05 To 07: START FROM HERE -->
+
+  // Declare once for both Q1 and Q2
+  let num1 = 13;
+  let num2 = 9;
+
+  // Q1
+    let sum = num1 + num2;
+    alert("Sum of 13 and 9 is " + sum);
+
+  // Q2
+    let sub = num1 - num2;
+    alert("Result of subtracting 9 from 13 is " + sub);
+
+    let mul = num1 * num2;
+    alert("Result of multiplying 13 and 9 is " + mul);
+
+    let div = num1 / num2;
+    alert("Result of dividing 13 by 9 is " + div);
+
+    let mod = num1 % num2;
+    alert("Result of modulus of 13 and 9 is " + mod);
+
+  // Q3
+    // a.
+     var num;
+
+    // b.
+    document.write("Value after variable declaration is: " + num + "<br>");
+
+    // c.
+    num = 3;
+
+    // d.
+    document.write("Initial value: " + num + "<br>");
+
+    // e.
+    num++;
+
+    // f.
+    document.write("Value after increment is: " + num + "<br>");
+
+    // g.
+    num = num + 7;
+
+    // h.
+    document.write("Value after addition is: " + num + "<br>");
+
+    // i.
+    num--;
+
+    // j.
+    document.write("Value after decrement is: " + num + "<br>");
+
+    // k.
+    var remainder = num % 3;
+    document.write("The remainder is: " + remainder);
+
+  // Q4
+    var ticketPrice = 600;
+
+
+    var tickets = 5;
+
+
+    var totalCost1 = ticketPrice * tickets;
+
+
+    document.write("Total cost to buy " + tickets + " tickets to a movie is " + totalCost1 + " PKR");
+
+  // Q5
+    var num = 4;
+
+
+    document.write("Multiplication table of " + num + "<br><br>");
+
+
+    for (var i = 1; i <= 10; i++) {
+        document.write(num + " x " + i + " = " + (num * i) + "<br>");
+    }
+
+  // Q6
+    var celsius = 12;
+    var fahrenheit = (celsius * 9/5) + 32;
+    document.write(celsius + "°C is " + fahrenheit + "°F");
+    document.write("<br>");
+
+    var fTemp = 68;
+    var cTemp = (fTemp - 32) * 5/9;
+    document.write(fTemp + "°F is " + cTemp + "°C");
+
+  // Q7
+    var priceItem1 = 560;
+    var priceItem2 = 200;
+
+
+    var qtyItem1 = 2;
+    var qtyItem2 = 5;
+
+
+    var shippingCharges = 150;
+
+
+    var total =
+    (priceItem1 * qtyItem1) +
+    (priceItem2 * qtyItem2) +
+    shippingCharges;
+
+
+     document.write("<h2>Shopping Cart</h2>");
+     document.write("Price of item 1 is " + priceItem1 + "<br>");
+     document.write("Quantity of item 1 is " + qtyItem1 + "<br>");
+     document.write("Price of item 2 is " + priceItem2 + "<br>");
+     document.write("Quantity of item 2 is " + qtyItem2 + "<br><br>");
+     document.write("Shipping Charges " + shippingCharges + "<br><br>");
+    document.write("<b>Total cost of your order is " + total + " PKR</b>");
+
+  // Q8
+    var totalMarks = 1200;
+    var obtainedMarks = 900;
+
+
+    var percentage1 = (obtainedMarks / totalMarks) * 100;
+
+
+    document.write("<h2>Marks Sheet</h2>");
+    document.write("Total marks : " + totalMarks + "<br>");
+    document.write("Marks obtained : " + obtainedMarks + "<br>");
+    document.write("Percentage1 : " + percentage1 + "%");
+
+  // Q9
+    document.write("Total currency in PKR : " + ((10 * 104) + (25 * 28)));
+  
+  // Q10
+    var x = 1;
+    alert((x + 5) * 10 / 2);
+
+  // Q11
+    var currentYear = 2015;
+    var birthYear = 1992;
+
+    var age1 = currentYear - birthYear;
+    var age2 = age1 - 1;
+
+    document.write("Current Year : " + currentYear + "<br>");
+    document.write("Birth Year : " + birthYear + "<br><br>");
+    document.write("They are either " + age2 + " or " + age1 + " years old");
+
+  // Q12
+    var radius = 12;
+    var pi = 3.142;
+
+    var circumference = 2 * pi * radius;
+
+    var area = pi * radius * radius;
+
+    document.write("Radius of a circle : " + radius + "<br>");
+    document.write("The circumference is : " + circumference + "<br>");
+    document.write("The area is : " + area);
+
+  // Q13
+    var num = 10;
+
+    document.write("The value of a is: " + num + "<br>");
+    document.write("........................................<br><br>");
+
+
+    document.write("The value of ++a is: " + (++num) + "<br>");
+    document.write("Now the value of a is: " + num + "<br><br>");
+
+
+    document.write("The value of a++ is: " + (num++) + "<br>");
+    document.write("Now the value of a is: " + num + "<br><br>");
+
+
+    document.write("The value of --a is: " + (--num) + "<br>");
+    document.write("Now the value of a is: " + num + "<br><br>");
+
+
+    document.write("The value of a-- is: " + (num--) + "<br>");
+    document.write("Now the value of a is: " + num + "<br>");
+
+  // Q14
+    var a1 = 2, b1 = 1;
+
+    var result = --a1 - --b1 + ++b1 + b1--;
+
+    document.write("a1 is " + a1 + "<br>");
+    document.write("b1 is " + b1 + "<br>");
+    document.write("result is " + result);
+
+  // Q15
+    let favoriteSnack = "Oreo biscuits";
+
+
+    let currentAge = 15;
+
+
+    let maxAge2 = 85;
+
+
+    let snacksPerDay = 2;
+
+
+    let yearsRemaining = maxAge2 - currentAge;
+    let totalSnacks = yearsRemaining * 365 * snacksPerDay;
+
+
+    document.write("Favorite Snack : " + favoriteSnack + "<br>");
+    document.write("Current Age : " + currentAge + "<br>");
+    document.write("Estimated Maximum Age : " + maxAge2 + "<br>");
+    document.write("Amount of snacks per day : " + snacksPerDay + "<br><br>");
+
+    document.write(
+    "You will need " +
+    totalSnacks +
+    " " +
+    favoriteSnack +
+    " to last you until the ripe old age of " +
+    maxAge2
+  );
+
+    </script>
+
+    <script>
+
+                    // <!-- Chapter 08 To 11: START FROM HERE -->
+
+  // Q1
+    let guestName = prompt("Enter your name:");
+   alert("Hi, " + guestName);
+
+  // Q2
+    let tableNum = prompt("Enter a number for multiplication table:");
+    if (tableNum === null || tableNum === "") {
+   tableNum = 5;
+  }
+   tableNum = Number(tableNum);
+
+   document.write("<h2>Multiplication Table of " + tableNum + "</h2>");
+   for (let i = 1; i <= 10; i++) {
+   document.write(tableNum + " x " + i + " = " + (tableNum * i) + "<br>");
+  }
+
+  // Q3
+    let city = prompt("Please enter your city:");
+    if (city && city.toLowerCase() === "karachi") {
+   alert("Welcome to city of lights");
+  }
+
+  // Q4
+    let gender = prompt("Please enter your gender:");
+    if (gender && gender.toLowerCase() === "male") {
+   alert("Good Morning Sir");
+  } else if (gender && gender.toLowerCase() === "female") {
+   alert("Good Morning Ma’am");
+  }
+
+  // Q5
+    let color = prompt("Enter traffic signal color:");
+    if (color === "red") {
+   console.log("Vehicles must stop");
+  } else if (color === "yellow") {
+   console.log("Vehicles should get ready to move");
+  } else if (color === "green") {
+   console.log("Vehicles can move now");
+  } else {
+   console.log("Wrong color");
+  }
+
+  // Q6
+    let maximumAge = Number(prompt("Enter maximum age:"));
+    let userAge = Number(prompt("Enter your current age:"));
+    if (userAge <= maximumAge) {
+   console.log("You are welcome");
+  } else {
+   console.log("Age limit exceeded");
+  }
+
+  // Q7
+    let fuel = Number(prompt("Enter remaining fuel in litres:"));
+    if (fuel < 0.25) {
+   console.log("Please refill the fuel in your car");
+  } else {
+   console.log("Fuel level is okay");
+  }
+
+  // Q8
+    let aVal = 4;
+    if (++aVal === 5) alert("Condition for variable a is true");
+
+    let bVal = 82;
+    if (bVal++ === 83) alert("Condition for variable b is true");
+
+    let cVal = 12;
+    if (cVal++ === 13) alert("Condition 1 is true");
+    if (cVal === 13) alert("Condition 2 is true");
+    if (++cVal < 14) alert("Condition 3 is true");
+    if (cVal === 14) alert("Condition 4 is true");
+
+    let materialCost = 20000;
+    let laborCost = 2000;
+    let totalCost = materialCost + laborCost;
+    if (totalCost === materialCost + laborCost) {
+   alert("The cost equals");
+  }
+
+    if (true) alert("True");
+    if (false) alert("False");
+
+    if ("car" < "cat") alert("car is smaller than cat");
+
+  // Q9
+    let sub1 = 75, sub2 = 70, sub3 = 74;
+    let totalPoints = 300;
+    let obtained = sub1 + sub2 + sub3;
+    let percentage = (obtained / totalPoints) * 100;
+
+    let grade, remarks;
+    if (percentage >= 80) {
+   grade = "A-one"; remarks = "Excellent";
+  } else if (percentage >= 70) {
+   grade = "A"; remarks = "Good";
+  } else if (percentage >= 60) {
+   grade = "B"; remarks = "You need to improve";
+  } else {
+   grade = "Fail"; remarks = "Sorry";
+  }
+
+    document.write("<h2>Marks Sheet</h2>");
+    document.write("Total Marks: " + totalPoints + "<br>");
+    document.write("Marks Obtained: " + obtained + "<br>");
+    document.write("Percentage: " + percentage.toFixed(0) + "%<br>");
+    document.write("Grade: " + grade + "<br>");
+    document.write("Remarks: " + remarks + "<br><br>");
+
+  // Q10
+    let item1Name = "T-Shirt", item2Name = "USB Flash Drive";
+    let item1Price = 1000, item2Price = 700;
+    let item1Qty = 2, item2Qty = 3;
+    let shipping = 250;
+
+    let cartTotal = (item1Price * item1Qty) + (item2Price * item2Qty) + shipping;
+    let discountTotal = cartTotal > 2000 ? cartTotal * 0.9 : cartTotal;
+
+    document.write("<h2>Shopping Cart</h2>");
+    document.write(item1Name + " price is " + item1Price + "<br>");
+    document.write("Quantity: " + item1Qty + "<br>");
+    document.write(item2Name + " price is " + item2Price + "<br>");
+    document.write("Quantity: " + item2Qty + "<br>");
+    document.write("Shipping Charges: " + shipping + "<br>");
+    document.write("Total Cost: " + cartTotal + " PKR<br>");
+    document.write("Discounted Price: " + discountTotal.toFixed(0) + " PKR<br><br>");
+
+  // Q11
+    let secretNumber = 7;
+    let guess = Number(prompt("Guess the secret number (1–10):"));
+    if (guess === secretNumber) {
+   alert("Bingo! Correct answer");
+  } else if (guess === secretNumber + 1 || guess === secretNumber - 1) {
+   alert("Close enough");
+  } else {
+   alert("Try again");
+  }
+
+  // Q12
+    let divNum = Number(prompt("Enter a number:"));
+   alert(divNum % 3 === 0 ? "Divisible by 3" : "Not divisible by 3");
+
+  // Q13
+    let teamA = prompt("Enter Team A name:");
+    let scoreA = Number(prompt("Enter Team A score:"));
+    let teamB = prompt("Enter Team B name:");
+    let scoreB = Number(prompt("Enter Team B score:"));
+
+    if (scoreA > scoreB) alert(teamA + " have won");
+    else if (scoreB > scoreA) alert(teamB + " have won");
+    else alert("Match is a tie");
+
+  // Q14
+    let country = "Pakistan", score = 92, isTrue = true;
+    if (typeof country === "string") alert(country + " is a string");
+    if (typeof score === "number") alert(score + " is a number");
+    if (typeof isTrue === "boolean") alert(isTrue + " is a boolean");
+
+  // Q15
+    let evenOdd = Number(prompt("Enter a number:"));
+   alert(evenOdd % 2 === 0 ? "Even number" : "Odd number");
+
+  // Q16
+    let T = Number(prompt("Enter temperature:"));
+    if (T > 40) alert("It is too hot outside");
+    else if (T > 30) alert("Weather is normal");
+    else if (T > 20) alert("Weather is cool");
+    else alert("It is very cold");
+
+  // Q17
+    let n1 = Number(prompt("Enter first number:"));
+    let n2 = Number(prompt("Enter second number:"));
+    let op = prompt("Enter operator (+ - * / %):");
+    let res;
+
+    if (op === "+") res = n1 + n2;
+    else if (op === "-") res = n1 - n2;
+    else if (op === "*") res = n1 * n2;
+    else if (op === "/") res = n1 / n2;
+    else if (op === "%") res = n1 % n2;
+
+    if (res !== undefined) alert(n1 + " " + op + " " + n2 + " = " + res);
+
+  // Q18
+    let day = prompt("Enter day name:").toLowerCase();
+    if (["monday","tuesday","wednesday","thursday","friday"].includes(day)) {
+   alert("It’s a weekday");
+  } else if (day === "saturday") {
+   alert("It’s weekend");
+  } else if (day === "sunday") {
+   alert("It’s a holiday");
+  } else {
+   alert("Invalid day");
+  }
+
+  // Q19
+    let points = Number(prompt("Enter points:"));
+    console.log(points > 50 ? "You are passed" : "Try again");
+
+  // Q20
+    let x1 = Number(prompt("Enter first number:"));
+    let y = Number(prompt("Enter second number:"));
+    if (x1 > y) console.log("Greater number is " + x1);
+    else if (y > x1) console.log("Greater number is " + y);
+    else console.log("Both numbers are equal");
+
+  // Q21
+    let lang = prompt("Enter language code (en, es, de):");
+    if (lang === "en") alert("Hello, World");
+    else if (lang === "es") alert("Hola, Mundo");
+    else if (lang === "de") alert("Hallo, Welt");
+    else alert("Hello, World");
+
+  // Q22
+    let userNumber = prompt("Enter a user Number:");
+    userNumber = Number(userNumber);
+
+    if (userNumber > 0) {
+    alert("The number is Positive");
+  } else if (userNumber < 0) {
+    alert("The number is Negative");
+  } else {
+    alert("The number is Zero");
+  }
+
+  // Q23
+    let number = prompt("Please enter a number");
+  number = Number(number);
+
+  let noun = prompt("Please enter a noun");
+
+  if (number === 1) {
+    alert(number + " " + noun);
+  } else {
+    alert(number + " " + noun + "s");
+  }
+
+</script>
+
+<script>
+                    // <!-- Chapter 12 To 13: START FROM HERE -->
+
+  // Q1
+    let inputNumber = Number(prompt("Enter a number"));
+
+   if (inputNumber % 3 === 0) {
+    alert("Number is divisible by 3");
+   } else {
+    alert("Number is not divisible by 3");
+   }
+
+  // Q2 
+    let evenOddNumber = Number(prompt("Enter a number"));
+
+   if (evenOddNumber % 2 === 0) {
+    alert("The number is Even");
+   } else {
+    alert("The number is Odd");
+   }
+
+  // Q3
+    let myAge = Number(prompt("Enter your age"));
+
+   if (myAge > 18) {
+    alert("Old enough");
+   } else {
+    alert("Too young");
+   }
+
+  // Q4
+    let ownName = "Ali";  
+
+   let enteredName = prompt("Enter your name");
+
+   if (enteredName === ownName) {
+    alert("Hello " + ownName + "! Nice to see you!");
+   }
+
+  // Q5
+    let checkNumber = Number(prompt("Enter a number"));
+
+    switch (checkNumber % 3) {
+    case 0:
+      alert("Number is divisible by 3");
+      break;
+     default:
+      alert("Number is not divisible by 3");
+    }
+
+  // Q6
+    let inputChar = prompt("Enter a single character:");
+
+    let asciiCode = inputChar.charCodeAt(0);
+
+    if (asciiCode >= 48 && asciiCode <= 57) {
+    alert("The character is a Number");
+   } else if (asciiCode >= 65 && asciiCode <= 90) {
+    alert("The character is an Uppercase Letter");
+   } else if (asciiCode >= 97 && asciiCode <= 122) {
+    alert("The character is a Lowercase Letter");
+   } else {
+    alert("The character is something else");
+   }
+
+  // Q7
+    let firstNum = Number(prompt("Enter the first number"));
+
+    let secondNum = Number(prompt("Enter the second number"));
+
+    let operatorInput = prompt("Enter an operator (+, -, *, /, %)");
+
+    switch (operatorInput) {
+     case "+":
+       alert("Result: " + (firstNum + secondNum));
+       break;
+     case "-":
+       alert("Result: " + (firstNum - secondNum));
+       break;
+     case "*":
+       alert("Result: " + (firstNum * secondNum));
+       break;
+     case "/":
+       if (secondNum !== 0) {
+         alert("Result: " + (firstNum / secondNum));
+       } else {
+         alert("Cannot divide by zero!");
+       }
+       break;
+     case "%":
+       if (secondNum !== 0) {
+         alert("Result: " + (firstNum % secondNum));
+       } else {
+         alert("Cannot divide by zero!");
+       }
+       break;
+     default:
+       alert("Invalid operator!");
+     } 
+
+  // Q8
+    let time = parseInt(prompt("24-hour format me time dalo (jaise 1900):"));
+
+    if (time >= 0 && time < 1200) {
+    console.log("Good morning");
+    }
+    else if (time >= 1200 && time < 1700) {
+    console.log("Good afternoon");
+    }
+    else if (time >= 1700 && time < 2100) {
+    console.log("Good evening");
+    }
+    else if (time >= 2100 && time <= 2359) {
+    console.log("Good night");
+    }
+    else {
+    console.log("Invalid time");
+    }
+
+  // Q9
+    let year = parseInt(prompt("Enter year in YYYY format:"));
+
+    if ((year % 4 === 0 && year % 100 !== 0) || (year % 400 === 0)) {
+    console.log(year + " is a Leap Year");
+    }
+    else {
+    console.log(year + " is NOT a Leap Year");
+    }
+
+  // Q10
+    let correctPassword = "abc123";
+
+    let userPassword = prompt("Enter your password:");
+
+    if (userPassword === "" || userPassword === null) {
+
+    alert("Please enter your password");
+    }
+    else if (userPassword === correctPassword) {
+
+    alert("Correct! The password you entered matches the original password");
+    }
+    else {
+
+    alert("Incorrect password");
+    }
+
+  // Q11
+    var personName = "Ali";
+
+    if (personName === "Fahad") {
+    document.write("Hello Fahad!");
+    } 
+    else {
+    document.write("You are not Fahad");
+    }
+  
+  // Q12
+    var greeting;
+    var hour = 13;
+
+    if (hour < 18) {
+    greeting = "Good day";
+    } 
+    else {
+    greeting = "Good evening";
+    }
+    document.write(greeting);
+
+  // Q13
+    let numA = parseInt(prompt("Pehla number enter karein:"));
+    let numB = parseInt(prompt("Dusra number enter karein:"));
+
+    if (numA > numB) {
+   console.log(numA + " bada number hai");
+    } else if (numB > numA) {
+   console.log(numB + " bada number hai");
+    } else {
+   console.log("Dono numbers equal hain");
+    }
+  
+  // Q14
+    let n11 = parseInt(prompt("Ek number enter karein:"));
+
+    if (n11 > 0) {
+   console.log("Number positive hai");
+    } else if (n11 < 0) {
+   console.log("Number negative hai");
+    } else {
+   console.log("Number zero hai");
+    }
+
+
+  // Q15
+    let currentHour = parseInt(prompt("Abhi ka hour enter karein (0-23):"));
+
+    if (currentHour >= 6 && currentHour <= 9) {
+   console.log("Breakfast is served.");
+    } else if (currentHour >= 11 && currentHour <= 13) {
+   console.log("Time for lunch.");
+    } else if (currentHour >= 17 && currentHour <= 20) {
+   console.log("It's dinner time.");
+    } else {
+   console.log("Sorry, you'll have to wait, or go get a snack.");
+    }
+
+  // Q16
+    let myVar = "Hello";
+
+    if (typeof myVar === "number") {
+   console.log("The type of the variable is number");
+    } else if (typeof myVar === "string") {
+   console.log("The type of the variable is string");
+    } else if (typeof myVar === "boolean") {
+   console.log("The type of the variable is boolean");
+    } else if (typeof myVar === "undefined") {
+   console.log("The type of the variable is undefined");
+    } else {
+   console.log("The variable is of some other type");
+    }
+
+  // Q17
+    let char = prompt("Ek character enter karein:");
+
+    char = char.toLowerCase();
+
+    if (char === "a" || char === "e" || char === "i" || char === "o" || char === "u") {
+   console.log(true); 
+    } else {
+   console.log(false);
+    }
+
+  // Q18
+    let output = 10 != 8;
+    console.log(output);
+
+  // Q19
+    var month = prompt("Enter month number (1-12):");
+    month = Number(month);
+
+    switch (month) {
+   case 1:
+    alert("January");
+    break;
+   case 2:
+    alert("February");
+    break;
+   case 3:
+    alert("March");
+    break;
+   case 4:
+    alert("April");
+    break;
+   case 5:
+    alert("May");
+    break;
+   case 6:
+    alert("June");
+    break;
+   case 7:
+    alert("July");
+    break;
+   case 8:
+    alert("August");
+    break;
+   case 9:
+    alert("September");
+    break;
+   case 10:
+    alert("October");
+    break;
+   case 11:
+    alert("November");
+    break;
+   case 12:
+    alert("December");
+    break;
+   default:
+    alert("Invalid month");
+    }
+
+  // Q20
+    var age = 16; // example value
+    var voteable = (age < 18) ? "Too young" : "Old enough";
+
+    alert(voteable);
+
+</script>
+
+<script>
+                      // <!-- Chapter 14 To 17: START FROM HERE -->
+
+  // Q1
+    var students = [];
+    students.push("Hassan");
+    students.push("Ayesha");
+    alert(students[0]);
+
+  // Q2
+    var students = new Array();
+    console.log(students);
+
+</script>
+</body>
+</html>
